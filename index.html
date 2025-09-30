@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Customer Registration</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(135deg, #1a237e 0%, #283593 100%);
+            font-family: 'Montserrat', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .registration-container {
+            background: #fff;
+            padding: 1rem 1.2rem;
+            border-radius: 1rem;
+            box-shadow: 0 4px 24px 0 rgba(31, 38, 135, 0.12);
+            width: 100%;
+            max-width: 270px;
+            border: 4px solid;
+            border-image: linear-gradient(90deg, #188dcb, #48c6ef, #17a695) 1;
+        }
+        .registration-container h2 {
+            text-align: center;
+            margin-bottom: 0.7rem;
+            color: #2d3a4b;
+            font-size: 1.0rem;
+            font-family: 'Montserrat', sans-serif;
+            background: none;
+            border-radius: 1.5rem;
+            padding: 0.3rem 0;
+            box-shadow: none;
+        }
+        .form-group {
+            margin-bottom: 0.8rem;
+        }
+        label {
+            display: block;
+            margin-bottom: 0.2rem;
+            color: #4a5a6a;
+            font-weight: 400;
+            font-size: 0.85rem;
+            font-family: 'Roboto', sans-serif;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="tel"] {
+            width: 100%;
+            padding: 0.4rem;
+            border: 1px solid #c3cfe2;
+            border-radius: 0.4rem;
+            font-size: 0.85rem;
+            background: #f5f7fa;
+            transition: border-color 0.2s, box-shadow 0.2s;
+            box-shadow: 0 1px 4px rgba(31, 38, 135, 0.06);
+            font-family: 'Roboto', sans-serif;
+        }
+        input:focus {
+            border-color: #291fe4;
+            outline: none;
+            box-shadow: 0 0 6px #6c63ff33;
+        }
+        .submit-btn {
+            width: 100%;
+            padding: 0.5rem;
+            background: linear-gradient(90deg, #1a237e 0%, #283593 50%, #48c6ef 100%);
+            color: #fff;
+            border: none;
+            border-radius: 0.4rem;
+            font-size: 0.95rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.2s, box-shadow 0.2s;
+            box-shadow: 0 2px 8px rgba(76, 110, 245, 0.10);
+            font-family: 'Montserrat', sans-serif;
+        }
+        .submit-btn:hover {
+            background: linear-gradient(90deg, #1916e5 0%, #6c63ff 100%);
+            box-shadow: 0 4px 16px rgba(76, 110, 245, 0.16);
+        }
+        .form-footer {
+            text-align: center;
+            margin-top: 0.5rem;
+            font-size: 0.8rem;
+            color: #1f15d4;
+            font-family: 'Roboto', sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <div class="registration-container">
+        <h2>Register Your Account</h2>
+        <form>
+            <div class="form-group">
+                <label for="role">Login as</label>
+                <select id="role" name="role" required style="width:100%;padding:0.4rem;border:1px solid #c3cfe2;border-radius:0.4rem;font-size:0.85rem;background:#f5f7fa;">
+                    <option value="user">User</option>
+                    <option value="admin">Admin</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" name="fullname" required>
+            </div>
+            <div class="form-group">
+                <label for="serial">Serial Number</label>
+                <input type="text" id="serial" name="serial" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <button type="submit" class="submit-btn">Create Account</button>
+        </form>
+        <div class="form-footer">
+            Already have an account? <a href="#" style="color:#48c6ef; text-decoration:underline;">Login</a>
+        </div>
+    </div>
+</body>
+</html>
